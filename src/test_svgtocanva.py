@@ -283,7 +283,7 @@ class TestArtwork(unittest.TestCase):
             self.assertEqual({f.name for f in release.iterdir()},
                              {"SVGtoCanva.py", "src", "README.md", "demo"})
             self.assertEqual({f.name for f in (release/"demo").iterdir()},
-                             {"paper-garden.svg", "paper-garden.pptx", "edited.png"})
+                             {"paper-garden.svg", "paper-garden.pptx", "edited.png", "canva-editor.png"})
             self.assertEqual(target, app.install())
             self.assertEqual(target.read_bytes(),Path(app.__file__).read_bytes())
             target.write_text("Custom app")

@@ -781,7 +781,7 @@ def package_files():
                "pptx.js", "runtime.mjs", "svg.js")
     release = [Path("README.md"), *(Path("src")/name for name in sources)]
     # Examples linked from the README never load automatically.
-    release.extend(Path("demo")/name for name in ("paper-garden.svg", "paper-garden.pptx", "edited.png"))
+    release.extend(Path("demo")/name for name in ("paper-garden.svg", "paper-garden.pptx", "edited.png", "canva-editor.png"))
     for name in release:
         file = root/name
         if file.is_file() and not file.is_symlink() and not file.parent.is_symlink():

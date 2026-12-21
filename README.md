@@ -2,9 +2,13 @@
 
 **Turn an SVG into a PowerPoint file you can edit in Canva.** Change a headline, recolor a shape or move an illustration without rebuilding the design. SVGtoCanva runs locally and turns the SVG's text and paths into separate objects in a `.pptx` file. You choose when to upload that file to Canva.
 
+![Paper Garden open in Canva with the Paper headline selected and the text editing toolbar visible](demo/canva-editor.png)
+
+*The word “Paper” is selected in Canva. The PPTX uses Liberation Serif, while Canva shows Liberation Sans here. If the lines overlap, move “Garden” down or reduce the headline size.*
+
 ## Try the Paper Garden demo
 
-[Download the editable PPTX](demo/paper-garden.pptx) · [Open the source SVG](demo/paper-garden.svg)
+[Editable PowerPoint file](demo/paper-garden.pptx) · [Original SVG](demo/paper-garden.svg)
 
 | Original SVG | After editing the exported slide |
 | --- | --- |
