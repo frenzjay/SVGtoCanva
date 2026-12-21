@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720"
+     role="img" aria-labelledby="title description">
+  <title id="title">Paper Garden</title>
+  <desc id="description">A cut-paper workshop invitation with three paper flowers in a striped blue vase.</desc>
+  <rect id="paper" width="1200" height="720" fill="#fff3da"/>
+
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#411829">
+    <path id="asterisk" fill="#e84820" d="M85 62h9v15l13-8 5 8-14 8 14 8-5 8-13-8v15h-9V93l-13 8-5-8 14-8-14-8 5-8 13 8Z"/>
+    <text id="workshop" x="130" y="94" font-weight="bold" font-size="23" letter-spacing="3">CUT-PAPER WORKSHOP</text>
+    <g font-family="Liberation Serif, Times New Roman, serif" font-weight="bold" font-size="166">
+      <text id="line-one" x="57" y="280" letter-spacing="-6">Paper</text>
+      <text id="line-two" x="57" y="425" letter-spacing="-6">Garden</text>
+    </g>
+    <rect id="divider" x="69" y="483" width="478" height="3"/>
+    <text id="time" x="67" y="558" font-weight="bold" font-size="42">Sunday, 10 AM</text>
+    <text id="location" x="69" y="610" font-size="29">Studio 04</text>
+    <text id="supplies" x="69" y="650" font-size="24" font-style="italic">All materials provided</text>
+  </g>
+
+  <g fill="#10543e">
+    <path id="poppy-stem" d="M770 153Q901 238 891 477L873 479Q882 255 758 165Z"/>
+    <path id="tulip-stem" d="M1016 187Q938 290 910 480L893 478Q921 285 1004 179Z"/>
+    <path id="daisy-stem" d="M676 352Q800 358 874 487L858 491Q789 375 674 368Z"/>
+    <path id="left-leaf" d="M871 416Q777 411 743 276Q856 296 871 416Z"/>
+    <path id="right-leaf" d="M926 427Q940 307 1131 299Q1088 424 926 427Z"/>
+    <path id="upper-leaf" d="M895 330Q847 235 922 150Q960 232 895 330Z"/>
+    <path id="lower-leaf" d="M816 455Q744 400 627 459Q718 512 816 455Z"/>
+  </g>
+  <path id="left-vein" fill="#92bc65" d="M777 311Q843 362 871 416Q836 375 777 311Z"/>
+  <path id="right-vein" fill="#92bc65" d="M926 427Q982 364 1086 326Q993 373 926 427Z"/>
+
+  <g aria-label="Poppy">
+    <path id="poppy" fill="#f54d22" d="M757 86C799 22 875 58 846 116C913 117 904 197 845 195C886 260 803 288 771 230C753 295 668 274 697 210C629 228 607 144 674 133C618 94 705 17 757 86Z"/>
+    <circle id="poppy-centre" cx="761" cy="156" r="48" fill="#ffbe29"/>
+    <path id="poppy-seeds" fill="#411829" d="M742 129l9-4 6 18-8 3ZM777 128l9 7-13 14-7-6ZM780 160l17-3 1 10-18 2ZM761 172l9-3 7 17-10 4ZM741 163l7 7-13 13-7-7ZM726 145l16 6-3 9-16-6Z"/>
+  </g>
+
+  <g aria-label="Tulip">
+    <path id="tulip" fill="#ff8caa" d="M953 106Q987 110 1019 159Q1026 116 1077 79Q1093 128 1081 178Q1116 150 1156 160C1136 227 1079 303 1005 267C940 236 940 169 953 106Z"/>
+    <path id="tulip-fold" fill="#dc3255" d="M1005 267Q1053 233 1081 178Q1077 247 1005 267Z"/>
+    <path id="tulip-crease" fill="#dc3255" d="M1005 267Q1031 212 1019 159Q1051 208 1005 267Z"/>
+  </g>
+
+  <g aria-label="Daisy">
+    <path id="daisy" fill="#ffbc22" d="M647 318C599 256 675 227 680 305C709 238 764 292 695 330C779 330 743 407 685 352C727 422 651 438 656 364C619 425 569 366 637 343C563 337 589 274 647 318Z"/>
+    <circle id="daisy-centre" cx="666" cy="335" r="24" fill="#411829"/>
+  </g>
+
+  <ellipse id="shadow" cx="913" cy="648" rx="208" ry="23" fill="#f6c698"/>
+  <path id="vase" fill="#3046ce" d="M775 439H1006L979 486C1102 540 999 649 952 651H829C780 647 680 540 802 486Z"/>
+  <path id="vase-rim" fill="#fff3da" d="M787 460H994L988 471H793Z"/>
+  <path id="upper-wave" fill="#fff3da" d="M766 524Q797 558 828 524T890 524T952 524T1014 524L1019 538Q984 507 952 541T890 541T828 541T761 538Z"/>
+  <path id="lower-wave" fill="#fff3da" d="M775 580Q804 610 833 580T891 580T949 580T1007 580L998 601Q975 569 949 597T891 597T833 597T784 601Z"/>
+
+  <g fill="#3046ce">
+    <path id="sparkle" d="M569 120Q574 161 608 165Q574 170 569 210Q564 170 530 165Q564 161 569 120Z"/>
+    <path id="small-sparkle" d="M1103 435Q1107 463 1133 468Q1107 473 1103 501Q1099 473 1073 468Q1099 463 1103 435Z"/>
+  </g>
+</svg>
